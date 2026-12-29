@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 270 50% 3%;
+    --foreground: 340 45% 96%;
+    --card: 340 35% 9%;
+    --card-foreground: 340 40% 96%;
+    --primary: 340 90% 66%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 330 28% 16%;
+    --secondary-foreground: 340 40% 95%;
+    --muted: 330 22% 18%;
+    --muted-foreground: 340 20% 74%;
+    --accent: 40 85% 68%;
+    --accent-foreground: 20 40% 12%;
+    --border: 340 30% 24%;
+    --input: 340 30% 24%;
+    --ring: 340 90% 66%;
+    --radius: 1.25rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    overflow: hidden;
+    background: #06030b;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Soft glass scrollbar for letter modal on compact phones */
+.custom-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(244, 201, 119, 0.32);
+  border-radius: 999px;
+}
