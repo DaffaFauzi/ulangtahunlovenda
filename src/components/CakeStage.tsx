@@ -107,7 +107,7 @@ export function CakeStage({ onNext }: CakeStageProps) {
         </div>
 
         <p className="font-cormorant text-[clamp(1.2rem,3vw,1.6rem)] italic leading-snug text-rose-50/92">
-          Selamat bertambah usia, Lovenda. Semoga hari ini berjalan hangat dan menyenangkan buat kamu.
+          Selamat 24 tahun, Lovenda. Resmi makin dewasa, tapi tenang — belum wajib jadi orang yang terlalu serius.
         </p>
 
         <Button size="lg" onClick={onNext} className="mt-1">

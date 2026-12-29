@@ -258,12 +258,12 @@ function createHeartMesh(): THREE.Mesh {
 }
 
 const ROSE_STORY_LINES = [
-  'Selamat ulang tahun, Lovenda.',
-  'Semoga langkahmu tahun ini terasa lebih ringan.',
-  'Terima kasih sudah mau berbagi cerita sejauh ini.',
-  'Hal sederhana seperti obrolan kita selalu menyenangkan.',
-  'Nggak perlu buru-buru — tetap jadi dirimu sendiri.',
-  'Sehat dan bahagia terus ya, Lovenda.',
+  'Tepat hari ini, resmi 24 tahun.',
+  'Selamat bertambah usia, Lovenda.',
+  'Semoga tahun ini lebih lancar dan minim drama.',
+  'Terima kasih sudah jadi teman ngobrol yang menyenangkan.',
+  'Jangan terlalu keras sama diri sendiri ya.',
+  'Sehat, lancar, dan bahagia terus di umur 24.',
 ];
 
 export function EnchantedRoseStage({ onBack }: EnchantedRoseStageProps) {
